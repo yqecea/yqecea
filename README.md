@@ -27,4 +27,4 @@ I build AI systems that can be measured: LangGraph agents with tools and human-i
 - [PrimeIntellect-ai/verifiers #3259](https://github.com/PrimeIntellect-ai/verifiers/pull/3259) — retry node and prime-agent downloads in shell.
 - [microsoft/PyRIT #5295](https://github.com/microsoft/PyRIT/pull/5295) — report compressed files with their own MIME type.
 
-<p align="center"><a href="https://yqecea.github.io">hub</a> &nbsp;·&nbsp; <a href="https://yqecea.github.io/portfolio">portfolio</a> &nbsp;·&nbsp; <a href="mailto:yqecea@gmail.com">email</a></p>
+<p align="center"><a href="https://yqecea.github.io">hub</a> &nbsp;·&nbsp; <a href="https://yqecea-portfolio.web.app">portfolio</a> &nbsp;·&nbsp; <a href="mailto:yqecea@gmail.com">email</a></p>
