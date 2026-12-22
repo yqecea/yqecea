@@ -2,30 +2,30 @@
 
 I make interfaces and AI tools. I founded [OySana](https://oysana-web.vercel.app/en), a small studio in Astana.
 
-I decide how a product should work, design the interface and build it with AI agents. I check the result.
+I work out how a product should behave, design the interface and build it with AI. I check the result myself.
 
 [My page](https://oysana-web.vercel.app/en/yqecea) · [По-русски](https://oysana-web.vercel.app/yqecea) · [Telegram](https://t.me/Shinro0000) · [X](https://x.com/yqecwa) · [yqecea@gmail.com](mailto:yqecea@gmail.com)
 
 ## At the studio
 
-- [TimeBuilding](https://oysana-web.vercel.app/en/work/timebuilding). A map for people who build mobile phone towers.
-- [VentControl](https://oysana-web.vercel.app/en/work/ventcontrol). Photo checks of ventilation.
-- [OyMessage](https://oysana-web.vercel.app/en/work/oymessage). A chat for your own AI agents. The [Hermes plugin](https://github.com/oysana/oymessage-hermes-plugin) is open source.
-- [OyVoice](https://oysana-web.vercel.app/en/work/oyvoice). Voice typing for the desktop, in closed beta.
+- [TimeBuilding](https://oysana-web.vercel.app/en/work/timebuilding). Tracks the construction of mobile base stations.
+- [VentControl](https://oysana-web.vercel.app/en/work/ventcontrol). Photo reports on ventilation cleaning.
+- [OyMessage](https://oysana-web.vercel.app/en/work/oymessage). A messenger for your AI assistants. For now it is a prototype. The [Hermes plugin](https://github.com/oysana/oymessage-hermes-plugin) is open source.
+- [OyVoice](https://oysana-web.vercel.app/en/work/oyvoice). Voice typing for Linux, in closed beta.
 - [All projects](https://oysana-web.vercel.app/en)
 
 ## My own projects
 
 **Try in the browser**
 
-- [SessionLens](https://yqecea.github.io/sessionlens/) shows step by step what an AI agent did and how many tokens it used. [Source](https://github.com/yqecea/sessionlens)
+- [SessionLens](https://yqecea.github.io/sessionlens/) shows step by step what an AI assistant did and what it cost. [Source](https://github.com/yqecea/sessionlens)
 - [Vertex](https://yqecea.github.io/vertex/examples/landing.html) is a set of interface parts in plain CSS. [Source](https://github.com/yqecea/vertex-design-system)
 
-**AI agents**
+**AI assistants**
 
-- [Nimbus](https://github.com/yqecea/nimbus-support-agent) is a support agent. It answers from documents and asks a person before giving a refund.
-- [Repo Lens](https://github.com/yqecea/repo-lens-mcp) lets an AI agent read a repository without changing anything in it.
-- [Guardrail Lab](https://github.com/yqecea/guardrail-lab) runs 15 attacks on an AI assistant and tests defenses against them.
+- [Nimbus](https://github.com/yqecea/nimbus-support-agent) is a customer support assistant. It answers from documents, and a person approves refunds.
+- [Repo Lens](https://github.com/yqecea/repo-lens-mcp) lets an AI assistant read a project's code without changing anything in it.
+- [Guardrail Lab](https://github.com/yqecea/guardrail-lab) shows 15 ways to trick an AI assistant and how to protect it.
 
 **For people who code with AI agents**
 
