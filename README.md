@@ -1,6 +1,6 @@
 # Yusuf Kabiden
 
-**Founder, Design Engineer & AI Engineer at [Oysana](https://oysana-web.vercel.app)** · Astana, Kazakhstan
+**Co-founder, Design Engineer & AI Engineer at [Oysana](https://oysana-web.vercel.app)** · Astana, Kazakhstan
 
 I build high-craft product interfaces and measurable AI systems—combining React and zero-dependency design systems with LangGraph agents, MCP servers, guardrails, and reproducible evals.
 
