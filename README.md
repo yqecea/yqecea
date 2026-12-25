@@ -13,10 +13,16 @@ I'm a design engineer and AI engineer in Astana, and a co-founder of [OySana](ht
 
 ## Products
 
-| | |
-| --- | --- |
-| [![AiPay](assets/aipay.png)](https://oysana.com/en/work/aipay)<br>**AiPay.** Kaspi payments for merchants. I built the first steps in the dashboard and am rebuilding the front end. | [![OyMessage](assets/oymessage.png)](https://oysana.com/en/work/oymessage)<br>**OyMessage.** One chat for all your AI agents. Our own product, still a prototype. |
-| [![MIS Pro](assets/mispro.png)](https://oysana.com/en/work/mispro)<br>**MIS Pro.** Helps a clinic prepare for accreditation. A team project, I worked on the front end. | [![OyVoice](assets/oyvoice.png)](https://oysana.com/en/work/oyvoice)<br>**OyVoice.** Voice typing for Linux, in closed beta. I lead the product and made its website. |
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/aipay"><img src="assets/aipay.png" alt="AiPay"></a><br><b>AiPay.</b> Kaspi payments for merchants. I built the first steps in the dashboard and am rebuilding the front end.</td>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/oymessage"><img src="assets/oymessage.png" alt="OyMessage"></a><br><b>OyMessage.</b> One chat for all your AI agents. Our own product, still a prototype.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/mispro"><img src="assets/mispro.png" alt="MIS Pro"></a><br><b>MIS Pro.</b> Helps a clinic prepare for accreditation. A team project, I worked on the front end.</td>
+    <td width="50%" valign="top"><a href="https://oysana.com/en/work/oyvoice"><img src="assets/oyvoice.png" alt="OyVoice"></a><br><b>OyVoice.</b> Voice typing for Linux, in closed beta. I lead the product and made its website.</td>
+  </tr>
+</table>
 
 [All projects](https://oysana.com/en/work)
 
